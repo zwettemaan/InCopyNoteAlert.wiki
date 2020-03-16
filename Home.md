@@ -129,6 +129,6 @@ You can change one or more of the words *true* into *false* (all lowercase) to t
 
 Do not change or remove anything else.
 
-You can also change the zoom percentage from 250 to some other percentage. Do not type a *%* sign with the percentage!
+You can also change the zoom percentage from 250 to some other percentage. Do not type a *%* sign with the percentage; it's *250*, not *250%*!
 
 If the script stops working after being tweaked, simply re-download it and start over with a fresh copy.
