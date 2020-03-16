@@ -18,7 +18,7 @@ The ShowNotes.jsx script should help with that! See further below for installati
 
 ## Version History
 
-16-Mar-2020: v1.0.2:  
+7-Mar-2020: v1.0.2:  
   Changed to MIT license  
   Fix bug when opening doc from previous version (e.g. open CC 2019 doc in a 2020 version app).
 
