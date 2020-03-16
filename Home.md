@@ -107,6 +107,10 @@ When you open a document, it will look for the presence of notes, and will show 
 
 Using the script is simple. When you open a document it will automatically check for notes.
 
+<img src="Images/Screen-Shot-2018-06-12-at-11.55.07-AM.png" width="620">
+
+<img src="Images/Screen-Shot-2018-06-12-at-11.56.13-AM.png" width="621">
+ 
 ## Tweaking
 
 There are a few small tweaks that can be made.
@@ -116,6 +120,8 @@ Open the script using a ‘real’ text editor program (like BBEdit, TextWrangle
 Avoid using a word processor program like TextEdit, MS Word… to edit the script. Word processors often destroy scripts.
 
 There is a section near the start where you can tweak the script.
+
+<img src="Images/Screen-Shot-2018-06-12-at-12.00.41-PM.png" width="514">  
 
 Save the tweaked script back to the startup scripts folder and restart InDesign or InCopy after making a tweak.
 
