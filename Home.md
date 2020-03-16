@@ -27,7 +27,6 @@ The ShowNotes.jsx script should help with that! See further below for installati
 
 8-Jun-2018: v1.0:  
   First release  
-  https://www.rorohiko.com/downloads/ShowNotes.jsx.zip
 
 ## About Rorohiko
 
