@@ -41,7 +41,7 @@ The scripts we write for our customers repay for themselves within weeks or mont
 
 First download the script: 
 
-If all is well, you should end up with a file called ShowNotes.jsx.
+If all is well, you should end up with a file called *ShowNotes.jsx*.
 
 This is an ExtendScript file.
 
