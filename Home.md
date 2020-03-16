@@ -6,7 +6,7 @@ How to get alerted when opening an InDesign/InCopy document that contains notes.
 
 At the Creative Pro Week 2018 in New Orleans, Anne-Marie Concepción posted the following suggestion for the ‘People’s Choice Script Challenge’:
 
-<img src="Images/am.jpg" width="20">  
+<img src="Images/am.jpg" width="40">  
 
 > I would like a script that would put up a big “There are Notes in this document” flashing graphic (I’d settle for an Alert dialog box) whenever I opened a file in InDesign (or InCopy) that had Notes in it. 
 
@@ -59,15 +59,15 @@ Right-click the *Application* folder on the Scripts panel.
 
 Select *Reveal in Finder* (Mac) or *Reveal in Explorer* (Windows) from the contextual menu.
 
-<img src="Images/InDesign-CCScreenSnapz001.png" width="400">  
+<img src="Images/InDesign-CCScreenSnapz001.png" width="249">  
 
 The *Scripts* folder contents will appear.
 
 In that folder, you’ll find a folder called *startup scripts*.
 
-<img src="Images/Screen-Shot-2018-06-12-at-11.27.42-AM.png" width="600">  
+<img src="Images/Screen-Shot-2018-06-12-at-11.27.42-AM.png" width="525">  
 
-<img src="Images/Screen-Shot-2018-06-12-at-11.32.51-AM.png" width="600">  
+<img src="Images/Screen-Shot-2018-06-12-at-11.32.51-AM.png" width="645">  
 
 Copy or move the *ShowNotes.jsx* script file into this *startup scripts* folder.
 
@@ -83,19 +83,19 @@ On computers that are administered by an I.T. department, you will need to ask t
 
 On my Mac it goes like this:
 
-<img src="Images/FinderScreenSnapz001-1.png">  
+<img src="Images/FinderScreenSnapz001-1.png" width="309">  
 
-<img src="Images/Screen-Shot-2018-06-12-at-11.38.49-AM.png">  
+<img src="Images/Screen-Shot-2018-06-12-at-11.38.49-AM.png" width="425">  
 
-<img src="Images/Screen-Shot-2018-06-12-at-11.39.03-AM.png">  
+<img src="Images/Screen-Shot-2018-06-12-at-11.39.03-AM.png" width="445">  
 
-<img src="Images/Screen-Shot-2018-06-12-at-11.42.13-AM.png">  
+<img src="Images/Screen-Shot-2018-06-12-at-11.42.13-AM.png" width="315">  
 
 And on Windows it looks similar, but it probably won’t ask for a password:
 
-<img src="Images/Screen-Shot-2018-06-12-at-11.47.00-AM.png">  
+<img src="Images/Screen-Shot-2018-06-12-at-11.47.00-AM.png" width="497">  
 
-<img src="Images/Screen-Shot-2018-06-12-at-11.47.12-AM.png">  
+<img src="Images/Screen-Shot-2018-06-12-at-11.47.12-AM.png" width="466">  
 
 **VERY IMPORTANT**: You must now restart InDesign or InCopy. Otherwise the script will not be activated.
 
