@@ -41,9 +41,13 @@ The scripts we write for our customers repay for themselves within weeks or mont
 
 ## Installing
 
-First download the script: 
+First download the Github repository as a ZIP file: 
 
-If all is well, you should end up with a file called *ShowNotes.jsx*.
+https://github.com/zwettemaan/InCopyNoteAlert/archive/master.zip
+
+The downloaded file is in .zip compressed format. You’ll need to decompress it unless your computer already does it automatically for you.
+
+If all is well, you should find a file called *ShowNotes.jsx* in the decompressed ZIP folder.
 
 This is an ExtendScript file.
 
