@@ -4,7 +4,7 @@
 
 How to get alerted when opening an InDesign/InCopy document that contains notes.
 
-At the Creative Pro Week 2018 in New Orleans, Anne-Marie Concepción posted the following suggestion for the ‘People’s Choice Script Challenge’:
+At the Creative Pro Week 2018 in New Orleans, Anne-Marie Concepción <img src="Images/am.jpg" width="100"> posted the following suggestion for the ‘People’s Choice Script Challenge’:
 
 > I would like a script that would put up a big “There are Notes in this document” flashing graphic (I’d settle for an Alert dialog box) whenever I opened a file in InDesign (or InCopy) that had Notes in it. 
 
