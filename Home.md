@@ -21,7 +21,7 @@ The ShowNotes.jsx script should help with that! See further below for installati
   Fix bug when opening doc from previous version (e.g. open CC 2019 doc in a 2020 version app).
 
 28-Feb-2019: v1.0.1: 
-  postpone the alert until various warning dialogs shown on document open have been dealt with by the user
+  postpone the alert until various warning dialogs shown on *document-open* have been dealt with by the user
 
 8-Jun-2018: v1.0:  
   First release
