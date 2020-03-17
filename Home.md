@@ -50,7 +50,7 @@ If all is well, you should find a file called *ShowNotes.jsx* in the decompresse
 
 This is an ExtendScript file.
 
-**Important Side Note**: There seems to be a bug in InDesign 2020 which makes ShowNotes.txt fail when installed as a startup script. Until this bug is fixed, InDesign 2020 users will need to install the script on the Scripts Panel (instead of in the startup scripts) and manually double-click the script each time they start up InDesign. The script remains active for the duration, until you quit InDesign 2020.
+**Important Side Note**: There seems to be a bug in InDesign 2020 which makes ShowNotes.jsx fail when installed as a startup script. Until this bug is fixed, InDesign 2020 users will need to install the script on the Scripts Panel (instead of in the startup scripts) and manually double-click the script each time they start up InDesign. The script remains active for the duration, until you quit InDesign 2020.
 
 Unlike most other scripts, it is not meant to be installed into the InDesign/InCopy *Scripts Panel* folder. 
 
